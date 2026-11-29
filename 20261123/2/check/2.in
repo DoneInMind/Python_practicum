@@ -1,0 +1,10 @@
+class B:
+    x = Num()
+
+b = B()
+b.x = "hello"
+print(b.x)
+b.x = [1, 2, 3]
+print(b.x)
+b.x = range(5)
+print(b.x)

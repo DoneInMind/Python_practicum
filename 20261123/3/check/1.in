@@ -1,0 +1,13 @@
+v = Vowel(a=1)
+print(v.answer)
+try:
+    v.answer = 100
+except AttributeError:
+    print("unluck")
+print(v.answer)
+
+print(v.full)
+v.full = True
+print(v.full)
+v.full = False
+print(v.full)

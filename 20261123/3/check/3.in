@@ -1,0 +1,7 @@
+v = Vowel()
+print(v, v.full)
+for name in ("y", "a", "i", "o", "u", "e"):
+    setattr(v, name, 67)
+    print(v.full, end=" ")
+print()
+print(v)

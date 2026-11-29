@@ -1,0 +1,11 @@
+@objcount
+class D:
+    def __del__(self):
+        print("67")
+
+x = D()
+y = D()
+print(D.counter)
+del x
+print(D.counter)
+del y

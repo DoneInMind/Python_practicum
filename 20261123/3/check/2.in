@@ -1,0 +1,15 @@
+v = Vowel(a=1, e=2)
+print(v)
+try:
+    print(v.o)
+except AttributeError:
+    print("o")
+try:
+    print(v.z)
+except AttributeError:
+    print("z")
+try:
+    v.z = 5
+except AttributeError:
+    print("z")
+print(v)

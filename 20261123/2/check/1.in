@@ -1,0 +1,9 @@
+class A:
+    x = Num()
+
+a = A()
+print(a.x)
+a.x = 5
+print(a.x)
+a.x = 3.14
+print(a.x)

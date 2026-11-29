@@ -1,0 +1,15 @@
+class HasBoth:
+    def __init__(self, real):
+        self.real = real
+    def __len__(self):
+        return 100
+
+class C:
+    a = Num()
+    b = Num()
+
+c = C()
+c.a = HasBoth(67)
+c.b = [1, 2, 3]
+print(c.a, c.b)
+print(C().a, C().b)

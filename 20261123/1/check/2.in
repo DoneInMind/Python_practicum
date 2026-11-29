@@ -1,0 +1,15 @@
+@objcount
+class Point:
+    def __init__(self, x, y=0):
+        self.x = x
+        self.y = y
+    def __del__(self):
+        pass
+
+p1 = Point(1, 2)
+p2 = Point(3)
+print(Point.counter)
+del p1
+print(Point.counter)
+p2 = None
+print(Point.counter)
