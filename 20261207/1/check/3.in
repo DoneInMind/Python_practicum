@@ -1,0 +1,11 @@
+class Calc(metaclass=dump):
+    def describe(self, name, age, score, active):
+        return f"{name} is {age}, score={score}, active={active}"
+
+    def check(self, flag=True):
+        return flag
+
+c = Calc()
+print(c.describe("Alice", 30, 95.5, True))
+print(c.check(False))
+print(c.check())

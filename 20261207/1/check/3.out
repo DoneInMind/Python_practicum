@@ -1,0 +1,6 @@
+describe: ('Alice', 30, 95.5, True), {}
+Alice is 30, score=95.5, active=True
+check: (False,), {}
+False
+check: (), {}
+True
