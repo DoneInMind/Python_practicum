@@ -1,0 +1,4 @@
+store 5 x
+out x
+ifeq x 5 nowhere
+out 99

@@ -1,0 +1,5 @@
+a = DivStr("HelloWorld")
+print(a.lower() % 3)
+print(a % 5 + DivStr() + a % 6)
+print(*a[2:8] // 2)
+print(*DivStr("xyz") // 1)

@@ -1,0 +1,9 @@
+:zero 42
+zero
+:one x x+1
+one 41
+:two a b a*b
+:four a b c d a+b+c+d
+two 6 7
+four 1 2 3 4
+quit "{}, {}"

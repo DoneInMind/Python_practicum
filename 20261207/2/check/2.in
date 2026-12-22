@@ -1,0 +1,30 @@
+This line is not a command
+  store 10 x
+  store abc z
+  out z
+  div x z infval
+  out infval
+  store 3 three
+  sub x three y
+  out y
+  mul x y w
+  out w
+  ifgt x y greater
+  out 0
+greater: just a noncommand line
+  out x
+  store 1 k
+  add k k k
+  store 2 two
+  ifeq k two equal
+  out 999
+equal: store 0 n
+  store 0 s
+  store 1 one
+  store 4 four
+loop: add s n s
+  add n one n
+  iflt n four loop
+  out s
+done: stop
+  out 555

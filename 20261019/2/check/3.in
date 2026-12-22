@@ -1,0 +1,7 @@
+:echo s s
+echo "hello world"
+:root x sqrt(x)
+root 16
+:zero 7
+zero
+quit "{} {}"
