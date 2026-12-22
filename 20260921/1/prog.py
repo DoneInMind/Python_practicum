@@ -1,9 +1,12 @@
-n = int(input())
-a = b = c = False
-if n % 2 == 0 and n % 25 == 0:
-    a = True
-if n % 2 != 0 and n % 25 == 0:
-    b = True
-if n % 8 == 0:
-    c = True
-print("A", "+" if a else "-", "B", "+" if b else "-", "C", "+" if c else "-")
+x = int(input())
+
+if (x % 25 == 0):
+    if (x % 2 == 0):
+        print("A + B - ", end = "")
+    else: print("A - B + ", end = "")
+else:
+    print("A - B - ", end = "")
+
+if (x % 8 == 0):
+    print("C +")
+else: print("C -")

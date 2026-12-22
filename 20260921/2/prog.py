@@ -1,9 +1,9 @@
-total = 0
-while total <= 21:
+s = 0
+while (s <= 21):
     x = int(input())
-    if x <= 0:
+    if (x <= 0):
         print(x)
         break
-    total += x
+    s += x
 else:
-    print(total)
+    print(s)
